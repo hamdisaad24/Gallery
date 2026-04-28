@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    border: none;
+    outline: none;
+    text-decoration: none;
+    list-style-type: none;
+    box-sizing: border-box;
+    position: relative;
+}
+
+/* 
+grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+
+
+
+*/
+
+body{
+    font-family: "Indie Flower", cursive;
+    height: 100svh;
+    max-width: 100svw;
+
+    display: grid;
+
+    /* gap: 20px; */
+
+    grid-template-columns: 1fr 4fr;
+    grid-template-rows: 70px 1fr 70px;
+
+    grid-template-areas: 
+    "h h"
+    "a m"
+    "a f"
+    
+    ;
+}
+
+
+header{
+    background-color: rgb(23, 23, 48);
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 30px;
+    grid-area: h;
+}
+
+header nav ul li a{
+    color: white;
+}
+
+header nav ul{
+    display: flex;
+    gap: 20px;
+}
+
+aside{
+    background-color: rgb(116, 116, 221);
+    padding: 20px;
+    color: white;
+    grid-area: a;
+}
+
+main{
+    padding: 10px;
+    grid-area: m;
+}
+
+main .all-images{
+    display: grid;
+    gap: 10px;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+}
+
+
+img{
+    width: 100%;
+} 
+
+
+footer{
+    background-color: rgb(23, 23, 48);
+    color: white;
+    padding: 20px;
+    grid-area: f;
+    text-align: center;
+}
+
+
+
+
+
+ 
+
+
