@@ -94,6 +94,27 @@ footer{
 
 
 
+@media(max-width:768px){
+    aside{
+        display: none;
+    }
+
+    body{
+        grid-template-areas: 
+        "h h"
+        "m m"
+        "f f"
+        ;
+    }
+
+}
+
+@media(max-width:425px){
+    nav{
+        display: none;
+    }
+}
+
 
  
 
